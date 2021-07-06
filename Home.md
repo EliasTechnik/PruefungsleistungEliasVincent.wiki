@@ -1,1 +1,1 @@
-Welcome to the PruefungsleistungEliasVincent wiki!
+Willkommen im Repository. Auf der folgenden Seite finden Sie die Beschreibung der Projektaufgabe.
