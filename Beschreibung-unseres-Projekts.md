@@ -6,7 +6,8 @@ Thema des Spiels: Der (KI-gesteuerte) Spieler befindet sich in einer Umgebung, w
 
 Unser Aufgabenstellung umfasst im groben folgende Klassen:
 - Gamemanager (Übernimmt jegliche Hintergrundoperationen des Spiels)
-- Playerhandler (Übersetzt Eingabewerte in die Bewegung des Spielerobjekts)
+- PlayerHandler (Übersetzt Eingabewerte in die Bewegung des Spielerobjekts)
 - Scoringclass (Bewertet die Handlung der KI bzw. des Spielers)
 - Storeclass (Serialisiert die Daten der Scoringclass)
 - Trainerclass (Lädt und nutzt Daten zum Erlernen des Verhaltens)
+- UIManager
