@@ -1,1 +1,1 @@
-Willkommen im Repository. Auf der folgenden Seite finden Sie die Beschreibung der Projektaufgabe.
+Willkommen im Repository. Auf der zweiten Seite finden Sie die Beschreibung der Projektaufgabe.
