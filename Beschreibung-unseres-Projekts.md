@@ -4,7 +4,7 @@ Wir wollen im Kontext des Machine Learnings und mittels Unity zur graphischen Da
 
 Thema des Spiels: Der (KI-gesteuerte) Spieler befindet sich in einer Umgebung, welche mit zufällig generierten Hindernissen versehen ist. Seine Aufgabe ist es, einen vorgegebenen Zielpunkt in kürzester Zeit zu erreichen. 
 
-Unser Aufgabenstellung umfasst im Groben folgende Klassen:
+Unser Aufgabenstellung umfasst im groben folgende Klassen:
 - Gamemanager (Übernimmt jegliche Hintergrundoperationen des Spiels)
 - Playerhandler (Übersetzt Eingabewerte in die Bewegung des Spielerobjekts)
 - Scoringclass (Bewertet die Handlung der KI bzw. des Spielers)
