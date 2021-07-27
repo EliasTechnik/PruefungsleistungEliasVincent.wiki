@@ -17,5 +17,4 @@ Anschließend sollte ein Projekt in der Tabelle auftauchen. Wenn sie dieses ankl
 ## Ausführen der Anwendung in Unity
 Hat sich Unity vollständig geöffnet so können Sie über den `Play` Button (Mittig am oberem Rand) die Anwendung ausführen.
 
-## Ausführen der Anwendung ohne Unity.
 
