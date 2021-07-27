@@ -17,5 +17,5 @@ Anschließend sollte ein Projekt in der Tabelle auftauchen. Wenn sie dieses ankl
 ## Ausführen der Anwendung in Unity
 Hat sich Unity vollständig geöffnet so können Sie über den `Play` Button (Mittig am oberem Rand) die Anwendung ausführen.
 
-## Es steht ein fertiger Build zur Verfügung, der ohne den Unity Editor gestartet werden kann. Dazu öffnen sie die  Unity_PruefungsleistungEliasVincent.exe innerhalb des Ordners ReadyToRunBuilds. Beendet kann dieser mit ALT+F4.
+### Es steht ein fertiger Build zur Verfügung, der ohne den Unity Editor gestartet werden kann. Dazu öffnen sie die  Unity_PruefungsleistungEliasVincent.exe innerhalb des Ordners ReadyToRunBuilds. Beendet kann dieser mit ALT+F4.
 
